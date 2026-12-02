@@ -1,0 +1,23 @@
+{
+ "source": "행정안전부 전국무인민원발급정보표준데이터 (지방행정 인허가·생활편의정보 파일)",
+ "sourceUrl": "https://www.data.go.kr/data/15012893/standard.do",
+ "sourceFileUrl": "https://file.localdata.go.kr/file/kiosk_info/installation_info",
+ "certFileUrl": "https://file.localdata.go.kr/file/kiosk_info/certificate_info",
+ "sourceDate": "2026-12-02",
+ "collectedAt": "2026-12-02 KST",
+ "rawUpdatedMax": "2026-11-30",
+ "total": 5811,
+ "closed": 5,
+ "detail": 2400,
+ "is24": 2091,
+ "weekend": 3915,
+ "night": 3576,
+ "late": 3231,
+ "fam": 4818,
+ "reg": 3197,
+ "withDocs": 3536,
+ "sidoCount": 16,
+ "sigunguCount": 232,
+ "withCoords": 0,
+ "docNote": "기기별 발급 가능 민원 목록은 원본 발급제증명 자료의 부분 커버리지(전국 230개 기관 중 77개 기관)입니다."
+}
