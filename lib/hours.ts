@@ -177,8 +177,9 @@ export function parseCompactSpans(s: string): { weekday: Span | null; holiday: S
   const [a, b] = s.split("|");
   const parse = (v: string): Span | null => {
     if (!v || v === "-") return null;
-    const [start, end] = v.split("-");
-    if (!start || !end) return null;
+    // 두 형식을 모두 받는다: "0530-2300"(카드용) / "05:30-23:00"(검색 색인 JSON)
+    const [start, end] = v.replace(/:/g, "").trim().split("-");
+    if (!start || !end || start.length !== 4 || end.length !== 4) return null;
     return { start: Number(start.slice(0, 2)) * 60 + Number(start.slice(2)), end: Number(end.slice(0, 2)) * 60 + Number(end.slice(2)) };
   };
   return { weekday: parse(a), holiday: parse(b) };

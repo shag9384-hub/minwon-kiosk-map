@@ -15,7 +15,7 @@ const GOOGLE_SITE_VERIFICATIONS = Array.from(
 
 const NAVER_SITE_VERIFICATIONS = Array.from(
   new Set(
-    ["3dd9785d0cef8113f22e4b28cfe3f0ee551b2f28", process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION].filter(
+    ["c5417ceb506a832f3a40dfc8c2b6d1e3ab80a9e6", process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION].filter(
       (value): value is string => Boolean(value && value.trim())
     )
   )
